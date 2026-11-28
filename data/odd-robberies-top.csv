@@ -1,0 +1,11 @@
+slug,date,event,method,details,winner,winner_slug,loser,loser_slug,ws,ls,gap
+rob-font-vs-marlon-vera-ufc-2022-04-30,2022-04-30,UFC Fight Night,U-DEC,Mike Bell 47 - 48. Sal D'amato 46 - 49. Junichiro Kamijo 46 - 49.,Marlon Vera,marlon-vera,Rob Font,rob-font,159,271,112
+robbie-lawler-vs-carlos-condit-ufc-195,2016-01-02,UFC 195,S-DEC,Derek Cleary 47 - 48. Tony Weeks 48 - 47. Chris Lee 47 - 48.,Robbie Lawler,robbie-lawler,Carlos Condit,carlos-condit,92,176,84
+ji-yeon-kim-vs-priscila-cachoeira-ufc-2022-02-26,2022-02-26,UFC Fight Night,U-DEC,Mike Bell 28 - 29. Sal D'amato 28 - 29. Adalaide Byrd 28 - 29.,Priscila Cachoeira,priscila-cachoeira,Ji Yeon Kim,ji-yeon-kim,102,170,68
+irene-aldana-vs-karol-rosa-ufc-296,2023-12-16,UFC 296,U-DEC,Derek Cleary 28 - 29. Ron McCarthy 28 - 29. Jacob Montalvo 28 - 29.,Irene Aldana,irene-aldana,Karol Rosa,karol-rosa,145,204,59
+martin-buday-vs-lukasz-brzeski-ufc-2022-08-13,2022-08-13,UFC Fight Night,S-DEC,Sal D'amato 28 - 29. Mike Bell 29 - 28. Eliot Kelly 28 - 29.,Martin Buday,martin-buday,Lukasz Brzeski,lukasz-brzeski,66,118,52
+carli-judice-vs-gabriella-fernandes-ufc-2024-06-15,2024-06-15,UFC Fight Night,S-DEC,Mike Bell 28 - 29. Adalaide Byrd 29 - 28. Chris Lee 28 - 29.,Gabriella Fernandes,gabriella-fernandes,Carli Judice,carli-judice,119,169,50
+lyoto-machida-vs-mauricio-rua-ufc-104,2009-10-24,UFC 104,U-DEC,Cecil Peoples 47 - 48. Nelson Hamilton 47 - 48. Marcos Rosales 47 - 48.,Lyoto Machida,lyoto-machida,Mauricio Rua,mauricio-rua,35,80,45
+nolan-ticman-vs-yao-zhikui-ufc-2015-05-16,2015-05-16,UFC Fight Night,S-DEC,Evan Field 28 - 29. Barry Foley 29 - 28. Christopher Shen 28 - 29.,Yao Zhikui,yao-zhikui,Nolan Ticman,nolan-ticman,9,52,43
+king-green-vs-thiago-moises-ufc-2020-10-31,2020-10-31,UFC Fight Night,U-DEC,Dave Hagen 28 - 29. Sal D'amato 28 - 29. Derek Cleary 28 - 29.,Thiago Moises,thiago-moises,King Green,king-green,42,85,43
+sergio-moraes-vs-tim-means-ufc-2018-02-03,2018-02-03,UFC Fight Night,S-DEC,Marcos Rosales 29 - 28. Phillipe Iorio 28 - 29. Tony Weeks 28 - 29.,Sergio Moraes,sergio-moraes,Tim Means,tim-means,87,129,42

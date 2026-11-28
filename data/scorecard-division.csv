@@ -1,0 +1,13 @@
+k,n,hit,brier
+catchweight,76,0.6711,0.2188
+heavyweight,547,0.6417,0.221
+flyweight,431,0.6381,0.2206
+womens-strawweight,383,0.6371,0.2251
+lightweight,1166,0.6346,0.2249
+bantamweight,792,0.6301,0.2186
+featherweight,882,0.6111,0.2289
+womens-flyweight,283,0.6007,0.2304
+middleweight,878,0.5979,0.2307
+light-heavyweight,550,0.5964,0.237
+womens-bantamweight,255,0.5961,0.2407
+welterweight,1082,0.5933,0.234
