@@ -1,9 +1,9 @@
 k,n,hit,brier
 catchweight,76,0.6711,0.2188
-heavyweight,547,0.6417,0.221
-flyweight,431,0.6381,0.2206
+heavyweight,547,0.6417,0.2211
+flyweight,431,0.6404,0.2206
 womens-strawweight,383,0.6371,0.2251
-lightweight,1166,0.6346,0.2249
+lightweight,1166,0.6355,0.2249
 bantamweight,792,0.6301,0.2186
 featherweight,882,0.6111,0.2289
 womens-flyweight,283,0.6007,0.2304

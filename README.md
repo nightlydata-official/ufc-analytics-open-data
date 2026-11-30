@@ -3,14 +3,14 @@
 
 Weekly UFC fighter careers, Elo ratings, judges, upsets, age curves and division trends. Updated every week from the live data on [cagenightly.com](https://cagenightly.com/data-license?utm_source=github).
 
-Last update: **2026-11-28** · 40 tables · License: **CC BY 4.0**
+Last update: **2026-11-30** · 40 tables · License: **CC BY 4.0**
 
 ## Tables
 
 ### careers
 Fighter careers: UFC record and per-minute striking, wrestling and control numbers for every active fighter.
 
-- `data/careers-fighters.csv` (737 rows, 36 columns)
+- `data/careers-fighters.csv` (732 rows, 36 columns)
 
 Live JSON: https://cagenightly.com/api/open?part=careers
 
@@ -25,8 +25,8 @@ Ratings: the Cage Nightly Elo rating and peak of the top 60 in each division.
 - `data/ratings-divisions-featherweight.csv` (60 rows, 7 columns)
 - `data/ratings-divisions-bantamweight.csv` (60 rows, 7 columns)
 - `data/ratings-divisions-flyweight.csv` (45 rows, 7 columns)
-- `data/ratings-divisions-womens-bantamweight.csv` (28 rows, 7 columns)
-- `data/ratings-divisions-womens-flyweight.csv` (36 rows, 7 columns)
+- `data/ratings-divisions-womens-bantamweight.csv` (27 rows, 7 columns)
+- `data/ratings-divisions-womens-flyweight.csv` (35 rows, 7 columns)
 - `data/ratings-divisions-womens-strawweight.csv` (39 rows, 7 columns)
 
 Live JSON: https://cagenightly.com/api/open?part=ratings

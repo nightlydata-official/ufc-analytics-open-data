@@ -1,18 +1,18 @@
 w,mu,sd,key,label
 0.2737,0,1,corner,Red corner (the UFC's designated favourite or champion)
-0.1991,0.1352,0.4948,elo,Rating gap (Elo)
-0.2402,0.0695,1.1535,str_off,Striking output vs what opponents allow
--0.3107,-0.055,1.0855,str_def,Strikes absorbed vs what opponents land
-0.1569,0.0491,1.3481,td_off,Takedowns vs what opponents allow
--0.0707,-0.0892,1.092,td_def,Takedowns conceded vs what opponents land
--0.062,0.006,0.141,ctrl,Control time vs opponents' usual
-0.0096,0.0122,0.8417,sub,Submission attempts
--0.0056,0.0093,0.4891,kd,Knockdowns landed
+0.1992,0.1352,0.4948,elo,Rating gap (Elo)
+0.2405,0.0687,1.1538,str_off,Striking output vs what opponents allow
+-0.3107,-0.0559,1.0861,str_def,Strikes absorbed vs what opponents land
+0.1569,0.0493,1.3481,td_off,Takedowns vs what opponents allow
+-0.0708,-0.0889,1.0921,td_def,Takedowns conceded vs what opponents land
+-0.0621,0.0061,0.141,ctrl,Control time vs opponents' usual
+0.0099,0.013,0.8418,sub,Submission attempts
+-0.0056,0.0094,0.4891,kd,Knockdowns landed
 -0.2825,0.0962,1.0524,age,Age
--0.0953,0.2063,2.2092,age33,Years past 33
+-0.0952,0.2063,2.2092,age33,Years past 33
 0.0584,0.0123,0.7784,reach,Reach
--0.1199,0.2872,0.9343,exp,UFC experience
--0.0697,0.0253,0.7135,layoff,Time since last fight
--0.1693,-0.0769,0.4332,debut,UFC debut
+-0.1202,0.2872,0.9343,exp,UFC experience
+-0.0698,0.0253,0.7135,layoff,Time since last fight
+-0.1691,-0.0769,0.4332,debut,UFC debut
 -0.0535,0.0021,0.1848,form,Last three results
 -0.0463,0.0407,0.7072,ko_recent,Knocked out in the last two years
