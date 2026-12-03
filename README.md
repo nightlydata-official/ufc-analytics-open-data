@@ -5,6 +5,32 @@ Weekly UFC fighter careers, Elo ratings, judges, upsets, age curves and division
 
 Last update: **2026-12-03** · 40 tables · License: **CC BY 4.0**
 
+## Quick start
+
+Python with pandas, reading straight from GitHub:
+
+```python
+import pandas as pd
+base = "https://raw.githubusercontent.com/nightlydata-official/ufc-analytics-open-data/main/data/"
+df = pd.read_csv(base + "careers-fighters.csv")
+```
+
+Hugging Face `datasets` (each table is a config):
+
+```python
+from datasets import load_dataset
+ds = load_dataset("nightlydata/ufc-analytics-open-data", "careers-fighters")
+```
+
+## Where to get it
+
+- GitHub: https://github.com/nightlydata-official/ufc-analytics-open-data
+- Hugging Face: https://huggingface.co/datasets/nightlydata/ufc-analytics-open-data
+- Kaggle: https://www.kaggle.com/datasets/nightlydata/ufc-analytics-open-data
+- Zenodo (monthly versions with a DOI): https://doi.org/10.5281/zenodo.24786143
+- Live JSON API: https://cagenightly.com/api/open
+- Column types and descriptions: `datapackage.json`
+
 ## Tables
 
 ### careers
@@ -115,6 +141,17 @@ DOI: [10.5281/zenodo.24786143](https://doi.org/10.5281/zenodo.24786143) (Zenodo,
 
 You are free to use, share and adapt the data, including commercially, as long as you credit Cage Nightly with a link to https://cagenightly.com.
 Full terms: https://cagenightly.com/data-license
+
+```bibtex
+@dataset{ufc_analytics_open_data,
+  title     = {UFC Analytics Open Data (Cage Nightly)},
+  author    = {Cage Nightly},
+  year      = {2026},
+  publisher = {Zenodo},
+  url       = {https://cagenightly.com/data-license},
+  doi       = {10.5281/zenodo.24786143}
+}
+```
 
 ## Notes
 
