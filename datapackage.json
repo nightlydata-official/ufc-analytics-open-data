@@ -1,0 +1,1829 @@
+{
+ "name": "ufc-analytics-open-data",
+ "title": "UFC Analytics Open Data (Cage Nightly)",
+ "description": "Weekly UFC fighter careers, Elo ratings, judges, upsets, age curves and division trends. Updated weekly from https://cagenightly.com.",
+ "version": "2026.12.03",
+ "created": "2026-12-03T14:20:29.235Z",
+ "homepage": "https://cagenightly.com/data-license",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Cage Nightly",
+   "path": "https://cagenightly.com"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "Cage Nightly",
+   "path": "https://cagenightly.com",
+   "role": "author"
+  }
+ ],
+ "keywords": [
+  "mma",
+  "sports",
+  "tabular",
+  "sports analytics",
+  "open data"
+ ],
+ "resources": [
+  {
+   "name": "careers-fighters",
+   "path": "data/careers-fighters.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Fighter careers: UFC record and per-minute striking, wrestling and control numbers for every active fighter.",
+   "schema": {
+    "fields": [
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "slug",
+      "type": "string"
+     },
+     {
+      "name": "division",
+      "type": "string"
+     },
+     {
+      "name": "country",
+      "type": "string"
+     },
+     {
+      "name": "rating",
+      "type": "integer"
+     },
+     {
+      "name": "rating_rank",
+      "type": "integer"
+     },
+     {
+      "name": "wins",
+      "type": "integer"
+     },
+     {
+      "name": "losses",
+      "type": "integer"
+     },
+     {
+      "name": "ko_wins",
+      "type": "integer"
+     },
+     {
+      "name": "sub_wins",
+      "type": "integer"
+     },
+     {
+      "name": "fights_with_stats",
+      "type": "integer"
+     },
+     {
+      "name": "minutes",
+      "type": "number"
+     },
+     {
+      "name": "sig_landed",
+      "type": "integer"
+     },
+     {
+      "name": "sig_attempted",
+      "type": "integer"
+     },
+     {
+      "name": "sig_absorbed",
+      "type": "integer"
+     },
+     {
+      "name": "opp_sig_attempted",
+      "type": "integer"
+     },
+     {
+      "name": "slpm",
+      "type": "number"
+     },
+     {
+      "name": "sapm",
+      "type": "number"
+     },
+     {
+      "name": "sig_accuracy",
+      "type": "number"
+     },
+     {
+      "name": "sig_defense",
+      "type": "number"
+     },
+     {
+      "name": "td_landed",
+      "type": "integer"
+     },
+     {
+      "name": "td_attempted",
+      "type": "integer"
+     },
+     {
+      "name": "td_per15",
+      "type": "number"
+     },
+     {
+      "name": "td_defense",
+      "type": "number"
+     },
+     {
+      "name": "knockdowns",
+      "type": "integer"
+     },
+     {
+      "name": "knockdowns_suffered",
+      "type": "integer"
+     },
+     {
+      "name": "control_share",
+      "type": "number"
+     },
+     {
+      "name": "sub_attempts",
+      "type": "integer"
+     },
+     {
+      "name": "head_landed",
+      "type": "integer"
+     },
+     {
+      "name": "body_landed",
+      "type": "integer"
+     },
+     {
+      "name": "leg_landed",
+      "type": "integer"
+     },
+     {
+      "name": "distance_landed",
+      "type": "integer"
+     },
+     {
+      "name": "clinch_landed",
+      "type": "integer"
+     },
+     {
+      "name": "ground_landed",
+      "type": "integer"
+     },
+     {
+      "name": "last_fight",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "ratings-divisions-heavyweight",
+   "path": "data/ratings-divisions-heavyweight.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Ratings: the Cage Nightly Elo rating and peak of the top 60 in each division.",
+   "schema": {
+    "fields": [
+     {
+      "name": "rank",
+      "type": "integer"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "slug",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     },
+     {
+      "name": "rating",
+      "type": "integer"
+     },
+     {
+      "name": "peak",
+      "type": "integer"
+     },
+     {
+      "name": "lastFight",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "ratings-divisions-light-heavyweight",
+   "path": "data/ratings-divisions-light-heavyweight.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Ratings: the Cage Nightly Elo rating and peak of the top 60 in each division.",
+   "schema": {
+    "fields": [
+     {
+      "name": "rank",
+      "type": "integer"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "slug",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     },
+     {
+      "name": "rating",
+      "type": "integer"
+     },
+     {
+      "name": "peak",
+      "type": "integer"
+     },
+     {
+      "name": "lastFight",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "ratings-divisions-middleweight",
+   "path": "data/ratings-divisions-middleweight.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Ratings: the Cage Nightly Elo rating and peak of the top 60 in each division.",
+   "schema": {
+    "fields": [
+     {
+      "name": "rank",
+      "type": "integer"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "slug",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     },
+     {
+      "name": "rating",
+      "type": "integer"
+     },
+     {
+      "name": "peak",
+      "type": "integer"
+     },
+     {
+      "name": "lastFight",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "ratings-divisions-welterweight",
+   "path": "data/ratings-divisions-welterweight.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Ratings: the Cage Nightly Elo rating and peak of the top 60 in each division.",
+   "schema": {
+    "fields": [
+     {
+      "name": "rank",
+      "type": "integer"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "slug",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     },
+     {
+      "name": "rating",
+      "type": "integer"
+     },
+     {
+      "name": "peak",
+      "type": "integer"
+     },
+     {
+      "name": "lastFight",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "ratings-divisions-lightweight",
+   "path": "data/ratings-divisions-lightweight.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Ratings: the Cage Nightly Elo rating and peak of the top 60 in each division.",
+   "schema": {
+    "fields": [
+     {
+      "name": "rank",
+      "type": "integer"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "slug",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     },
+     {
+      "name": "rating",
+      "type": "integer"
+     },
+     {
+      "name": "peak",
+      "type": "integer"
+     },
+     {
+      "name": "lastFight",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "ratings-divisions-featherweight",
+   "path": "data/ratings-divisions-featherweight.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Ratings: the Cage Nightly Elo rating and peak of the top 60 in each division.",
+   "schema": {
+    "fields": [
+     {
+      "name": "rank",
+      "type": "integer"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "slug",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     },
+     {
+      "name": "rating",
+      "type": "integer"
+     },
+     {
+      "name": "peak",
+      "type": "integer"
+     },
+     {
+      "name": "lastFight",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "ratings-divisions-bantamweight",
+   "path": "data/ratings-divisions-bantamweight.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Ratings: the Cage Nightly Elo rating and peak of the top 60 in each division.",
+   "schema": {
+    "fields": [
+     {
+      "name": "rank",
+      "type": "integer"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "slug",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     },
+     {
+      "name": "rating",
+      "type": "integer"
+     },
+     {
+      "name": "peak",
+      "type": "integer"
+     },
+     {
+      "name": "lastFight",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "ratings-divisions-flyweight",
+   "path": "data/ratings-divisions-flyweight.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Ratings: the Cage Nightly Elo rating and peak of the top 60 in each division.",
+   "schema": {
+    "fields": [
+     {
+      "name": "rank",
+      "type": "integer"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "slug",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     },
+     {
+      "name": "rating",
+      "type": "integer"
+     },
+     {
+      "name": "peak",
+      "type": "integer"
+     },
+     {
+      "name": "lastFight",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "ratings-divisions-womens-bantamweight",
+   "path": "data/ratings-divisions-womens-bantamweight.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Ratings: the Cage Nightly Elo rating and peak of the top 60 in each division.",
+   "schema": {
+    "fields": [
+     {
+      "name": "rank",
+      "type": "integer"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "slug",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     },
+     {
+      "name": "rating",
+      "type": "integer"
+     },
+     {
+      "name": "peak",
+      "type": "integer"
+     },
+     {
+      "name": "lastFight",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "ratings-divisions-womens-flyweight",
+   "path": "data/ratings-divisions-womens-flyweight.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Ratings: the Cage Nightly Elo rating and peak of the top 60 in each division.",
+   "schema": {
+    "fields": [
+     {
+      "name": "rank",
+      "type": "integer"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "slug",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     },
+     {
+      "name": "rating",
+      "type": "integer"
+     },
+     {
+      "name": "peak",
+      "type": "integer"
+     },
+     {
+      "name": "lastFight",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "ratings-divisions-womens-strawweight",
+   "path": "data/ratings-divisions-womens-strawweight.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Ratings: the Cage Nightly Elo rating and peak of the top 60 in each division.",
+   "schema": {
+    "fields": [
+     {
+      "name": "rank",
+      "type": "integer"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "slug",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     },
+     {
+      "name": "rating",
+      "type": "integer"
+     },
+     {
+      "name": "peak",
+      "type": "integer"
+     },
+     {
+      "name": "lastFight",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "divisions-seasons",
+   "path": "data/divisions-seasons.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Divisions: fights, finishes by method, average length and Fight of the Night bonuses per division and year since 2005.",
+   "schema": {
+    "fields": [
+     {
+      "name": "division",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "type": "integer"
+     },
+     {
+      "name": "fights",
+      "type": "integer"
+     },
+     {
+      "name": "ko_tko",
+      "type": "integer"
+     },
+     {
+      "name": "submissions",
+      "type": "integer"
+     },
+     {
+      "name": "decisions",
+      "type": "integer"
+     },
+     {
+      "name": "avg_minutes",
+      "type": "number"
+     },
+     {
+      "name": "fight_of_the_night",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "judges-judges",
+   "path": "data/judges-judges.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Judges and referees: scoring tendencies, dissent rate and the stoppage profile of each referee.",
+   "schema": {
+    "fields": [
+     {
+      "name": "judge",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     },
+     {
+      "name": "cards",
+      "type": "integer"
+     },
+     {
+      "name": "first_year",
+      "type": "integer"
+     },
+     {
+      "name": "last_year",
+      "type": "integer"
+     },
+     {
+      "name": "main_jurisdiction",
+      "type": "string"
+     },
+     {
+      "name": "dissent_cards",
+      "type": "integer"
+     },
+     {
+      "name": "dissent_rate",
+      "type": "number"
+     },
+     {
+      "name": "dissent_rate_adjusted",
+      "type": "number"
+     },
+     {
+      "name": "dissent_ci_low",
+      "type": "number"
+     },
+     {
+      "name": "dissent_ci_high",
+      "type": "number"
+     },
+     {
+      "name": "split_decisions",
+      "type": "integer"
+     },
+     {
+      "name": "split_minority_cards",
+      "type": "integer"
+     },
+     {
+      "name": "split_minority_rate",
+      "type": "number"
+     },
+     {
+      "name": "split_minority_ci_low",
+      "type": "number"
+     },
+     {
+      "name": "split_minority_ci_high",
+      "type": "number"
+     },
+     {
+      "name": "stat_sheet_agreement",
+      "type": "number"
+     },
+     {
+      "name": "stat_sheet_cards",
+      "type": "integer"
+     },
+     {
+      "name": "stat_sheet_lean_vs_colleagues",
+      "type": "number"
+     },
+     {
+      "name": "favourite_lean",
+      "type": "number"
+     },
+     {
+      "name": "favourite_lean_ci_low",
+      "type": "number"
+     },
+     {
+      "name": "favourite_lean_ci_high",
+      "type": "number"
+     },
+     {
+      "name": "favourite_fights",
+      "type": "integer"
+     },
+     {
+      "name": "home_lean",
+      "type": "number"
+     },
+     {
+      "name": "home_lean_ci_low",
+      "type": "number"
+     },
+     {
+      "name": "home_lean_ci_high",
+      "type": "number"
+     },
+     {
+      "name": "home_fights",
+      "type": "integer"
+     },
+     {
+      "name": "champion_lean",
+      "type": "number"
+     },
+     {
+      "name": "champion_fights",
+      "type": "integer"
+     },
+     {
+      "name": "full_length_cards",
+      "type": "integer"
+     },
+     {
+      "name": "cards_with_10_8",
+      "type": "integer"
+     },
+     {
+      "name": "ten_eight_index",
+      "type": "number"
+     },
+     {
+      "name": "close_fight_cards",
+      "type": "integer"
+     },
+     {
+      "name": "wide_in_close_index",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "judges-referees",
+   "path": "data/judges-referees.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Judges and referees: scoring tendencies, dissent rate and the stoppage profile of each referee.",
+   "schema": {
+    "fields": [
+     {
+      "name": "n",
+      "type": "integer"
+     },
+     {
+      "name": "dq",
+      "type": "integer"
+     },
+     {
+      "name": "ko",
+      "type": "number"
+     },
+     {
+      "name": "exp",
+      "type": "number"
+     },
+     {
+      "name": "fin",
+      "type": "number"
+     },
+     {
+      "name": "sub",
+      "type": "number"
+     },
+     {
+      "name": "last",
+      "type": "integer"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "r1ko",
+      "type": "integer"
+     },
+     {
+      "name": "cmp_n",
+      "type": "integer"
+     },
+     {
+      "name": "first",
+      "type": "integer"
+     },
+     {
+      "name": "events",
+      "type": "integer"
+     },
+     {
+      "name": "excess_ci",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "aging-curve",
+   "path": "data/aging-curve.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Aging: win rate by age, the age gap effect, the oldest winners and peak ages by division.",
+   "schema": {
+    "fields": [
+     {
+      "name": "age",
+      "type": "integer"
+     },
+     {
+      "name": "n",
+      "type": "integer"
+     },
+     {
+      "name": "win",
+      "type": "number"
+     },
+     {
+      "name": "slpm",
+      "type": "number"
+     },
+     {
+      "name": "sapm",
+      "type": "number"
+     },
+     {
+      "name": "kol",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "aging-ageGap",
+   "path": "data/aging-ageGap.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Aging: win rate by age, the age gap effect, the oldest winners and peak ages by division.",
+   "schema": {
+    "fields": [
+     {
+      "name": "bk",
+      "type": "integer"
+     },
+     {
+      "name": "n",
+      "type": "integer"
+     },
+     {
+      "name": "young",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "aging-oldestWinners",
+   "path": "data/aging-oldestWinners.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Aging: win rate by age, the age gap effect, the oldest winners and peak ages by division.",
+   "schema": {
+    "fields": [
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "fslug",
+      "type": "string"
+     },
+     {
+      "name": "age",
+      "type": "integer"
+     },
+     {
+      "name": "days",
+      "type": "integer"
+     },
+     {
+      "name": "opp",
+      "type": "string"
+     },
+     {
+      "name": "slug",
+      "type": "string"
+     },
+     {
+      "name": "method",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "title_fight",
+      "type": "boolean"
+     }
+    ]
+   }
+  },
+  {
+   "name": "aging-peaks",
+   "path": "data/aging-peaks.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Aging: win rate by age, the age gap effect, the oldest winners and peak ages by division.",
+   "schema": {
+    "fields": [
+     {
+      "name": "division",
+      "type": "string"
+     },
+     {
+      "name": "peak.age",
+      "type": "integer"
+     },
+     {
+      "name": "peak.n",
+      "type": "integer"
+     },
+     {
+      "name": "peak.win",
+      "type": "number"
+     },
+     {
+      "name": "peak.slpm",
+      "type": "number"
+     },
+     {
+      "name": "peak.sapm",
+      "type": "number"
+     },
+     {
+      "name": "peak.kol",
+      "type": "number"
+     },
+     {
+      "name": "n",
+      "type": "integer"
+     },
+     {
+      "name": "at35.age",
+      "type": "integer"
+     },
+     {
+      "name": "at35.n",
+      "type": "integer"
+     },
+     {
+      "name": "at35.win",
+      "type": "number"
+     },
+     {
+      "name": "at35.slpm",
+      "type": "number"
+     },
+     {
+      "name": "at35.sapm",
+      "type": "number"
+     },
+     {
+      "name": "at35.kol",
+      "type": "number"
+     },
+     {
+      "name": "at35",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "odd-cities",
+   "path": "data/odd-cities.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Oddities: cities, altitude, home advantage, robberies, comebacks, the clock, eras and late rounds.",
+   "schema": {
+    "fields": [
+     {
+      "name": "city",
+      "type": "string"
+     },
+     {
+      "name": "country",
+      "type": "string"
+     },
+     {
+      "name": "n",
+      "type": "integer"
+     },
+     {
+      "name": "ko",
+      "type": "number"
+     },
+     {
+      "name": "sub",
+      "type": "number"
+     },
+     {
+      "name": "dec",
+      "type": "number"
+     },
+     {
+      "name": "mins",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "odd-altitude",
+   "path": "data/odd-altitude.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Oddities: cities, altitude, home advantage, robberies, comebacks, the clock, eras and late rounds.",
+   "schema": {
+    "fields": [
+     {
+      "name": "city",
+      "type": "string"
+     },
+     {
+      "name": "n",
+      "type": "integer"
+     },
+     {
+      "name": "ko",
+      "type": "number"
+     },
+     {
+      "name": "mins",
+      "type": "number"
+     },
+     {
+      "name": "dist",
+      "type": "number"
+     },
+     {
+      "name": "drop",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "odd-home-countries",
+   "path": "data/odd-home-countries.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Oddities: cities, altitude, home advantage, robberies, comebacks, the clock, eras and late rounds.",
+   "schema": {
+    "fields": [
+     {
+      "name": "country",
+      "type": "string"
+     },
+     {
+      "name": "n",
+      "type": "integer"
+     },
+     {
+      "name": "pct",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "odd-referees",
+   "path": "data/odd-referees.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Oddities: cities, altitude, home advantage, robberies, comebacks, the clock, eras and late rounds.",
+   "schema": {
+    "fields": [
+     {
+      "name": "referee",
+      "type": "string"
+     },
+     {
+      "name": "n",
+      "type": "integer"
+     },
+     {
+      "name": "fin",
+      "type": "number"
+     },
+     {
+      "name": "ko",
+      "type": "number"
+     },
+     {
+      "name": "dec",
+      "type": "number"
+     },
+     {
+      "name": "r1s",
+      "type": "integer"
+     },
+     {
+      "name": "first",
+      "type": "integer"
+     },
+     {
+      "name": "last",
+      "type": "integer"
+     },
+     {
+      "name": "night",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "odd-judges",
+   "path": "data/odd-judges.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Oddities: cities, altitude, home advantage, robberies, comebacks, the clock, eras and late rounds.",
+   "schema": {
+    "fields": [
+     {
+      "name": "judge",
+      "type": "string"
+     },
+     {
+      "name": "cards",
+      "type": "integer"
+     },
+     {
+      "name": "splits",
+      "type": "integer"
+     },
+     {
+      "name": "dissent",
+      "type": "integer"
+     },
+     {
+      "name": "rate",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "odd-robberies-top",
+   "path": "data/odd-robberies-top.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Oddities: cities, altitude, home advantage, robberies, comebacks, the clock, eras and late rounds.",
+   "schema": {
+    "fields": [
+     {
+      "name": "slug",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "event",
+      "type": "string"
+     },
+     {
+      "name": "method",
+      "type": "string"
+     },
+     {
+      "name": "details",
+      "type": "string"
+     },
+     {
+      "name": "winner",
+      "type": "string"
+     },
+     {
+      "name": "winner_slug",
+      "type": "string"
+     },
+     {
+      "name": "loser",
+      "type": "string"
+     },
+     {
+      "name": "loser_slug",
+      "type": "string"
+     },
+     {
+      "name": "ws",
+      "type": "integer"
+     },
+     {
+      "name": "ls",
+      "type": "integer"
+     },
+     {
+      "name": "gap",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "odd-comebacks-top",
+   "path": "data/odd-comebacks-top.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Oddities: cities, altitude, home advantage, robberies, comebacks, the clock, eras and late rounds.",
+   "schema": {
+    "fields": [
+     {
+      "name": "slug",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "event",
+      "type": "string"
+     },
+     {
+      "name": "winner",
+      "type": "string"
+     },
+     {
+      "name": "winner_slug",
+      "type": "string"
+     },
+     {
+      "name": "loser",
+      "type": "string"
+     },
+     {
+      "name": "method",
+      "type": "string"
+     },
+     {
+      "name": "end_round",
+      "type": "integer"
+     },
+     {
+      "name": "kds",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "odd-eras",
+   "path": "data/odd-eras.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Oddities: cities, altitude, home advantage, robberies, comebacks, the clock, eras and late rounds.",
+   "schema": {
+    "fields": [
+     {
+      "name": "y",
+      "type": "integer"
+     },
+     {
+      "name": "n",
+      "type": "integer"
+     },
+     {
+      "name": "ko",
+      "type": "number"
+     },
+     {
+      "name": "sub",
+      "type": "number"
+     },
+     {
+      "name": "dec",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "odd-lateRounds-rounds",
+   "path": "data/odd-lateRounds-rounds.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Oddities: cities, altitude, home advantage, robberies, comebacks, the clock, eras and late rounds.",
+   "schema": {
+    "fields": [
+     {
+      "name": "r",
+      "type": "integer"
+     },
+     {
+      "name": "ko",
+      "type": "integer"
+     },
+     {
+      "name": "sub",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "predictions-logged",
+   "path": "data/predictions-logged.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Predictions: every logged pre-fight pick of the Cage Nightly Fight Model and its backtest.",
+   "schema": {
+    "fields": [
+     {
+      "name": "fight_slug",
+      "type": "string"
+     },
+     {
+      "name": "red",
+      "type": "string"
+     },
+     {
+      "name": "blue",
+      "type": "string"
+     },
+     {
+      "name": "event",
+      "type": "string"
+     },
+     {
+      "name": "event_slug",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "p_red",
+      "type": "number"
+     },
+     {
+      "name": "model",
+      "type": "string"
+     },
+     {
+      "name": "first_logged_at",
+      "type": "string"
+     },
+     {
+      "name": "logged_at",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "integer"
+     },
+     {
+      "name": "method",
+      "type": "string"
+     },
+     {
+      "name": "title",
+      "type": "boolean"
+     },
+     {
+      "name": "winner",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "predictions-backtest-buckets",
+   "path": "data/predictions-backtest-buckets.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Predictions: every logged pre-fight pick of the Cage Nightly Fight Model and its backtest.",
+   "schema": {
+    "fields": [
+     {
+      "name": "lo",
+      "type": "integer"
+     },
+     {
+      "name": "n",
+      "type": "integer"
+     },
+     {
+      "name": "pred",
+      "type": "number"
+     },
+     {
+      "name": "hit",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "predictions-backtest-seasons",
+   "path": "data/predictions-backtest-seasons.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Predictions: every logged pre-fight pick of the Cage Nightly Fight Model and its backtest.",
+   "schema": {
+    "fields": [
+     {
+      "name": "year",
+      "type": "integer"
+     },
+     {
+      "name": "n",
+      "type": "integer"
+     },
+     {
+      "name": "hit",
+      "type": "number"
+     },
+     {
+      "name": "brier",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "scorecard-division",
+   "path": "data/scorecard-division.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Scorecard: how the Fight Model picks did, with the biggest upsets.",
+   "schema": {
+    "fields": [
+     {
+      "name": "k",
+      "type": "string"
+     },
+     {
+      "name": "n",
+      "type": "integer"
+     },
+     {
+      "name": "hit",
+      "type": "number"
+     },
+     {
+      "name": "brier",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "scorecard-context",
+   "path": "data/scorecard-context.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Scorecard: how the Fight Model picks did, with the biggest upsets.",
+   "schema": {
+    "fields": [
+     {
+      "name": "k",
+      "type": "string"
+     },
+     {
+      "name": "n",
+      "type": "integer"
+     },
+     {
+      "name": "hit",
+      "type": "number"
+     },
+     {
+      "name": "brier",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "scorecard-gap",
+   "path": "data/scorecard-gap.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Scorecard: how the Fight Model picks did, with the biggest upsets.",
+   "schema": {
+    "fields": [
+     {
+      "name": "k",
+      "type": "string"
+     },
+     {
+      "name": "n",
+      "type": "integer"
+     },
+     {
+      "name": "hit",
+      "type": "number"
+     },
+     {
+      "name": "brier",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "scorecard-methods",
+   "path": "data/scorecard-methods.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Scorecard: how the Fight Model picks did, with the biggest upsets.",
+   "schema": {
+    "fields": [
+     {
+      "name": "who",
+      "type": "string"
+     },
+     {
+      "name": "method",
+      "type": "string"
+     },
+     {
+      "name": "n",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "scorecard-upsets",
+   "path": "data/scorecard-upsets.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Scorecard: how the Fight Model picks did, with the biggest upsets.",
+   "schema": {
+    "fields": [
+     {
+      "name": "slug",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "event",
+      "type": "string"
+     },
+     {
+      "name": "event_slug",
+      "type": "string"
+     },
+     {
+      "name": "winner",
+      "type": "string"
+     },
+     {
+      "name": "winner_slug",
+      "type": "string"
+     },
+     {
+      "name": "loser",
+      "type": "string"
+     },
+     {
+      "name": "p",
+      "type": "number"
+     },
+     {
+      "name": "method",
+      "type": "string"
+     },
+     {
+      "name": "round",
+      "type": "integer"
+     },
+     {
+      "name": "title",
+      "type": "boolean"
+     }
+    ]
+   }
+  },
+  {
+   "name": "model-coefs",
+   "path": "data/model-coefs.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Model report: calibration and accuracy of the Fight Model.",
+   "schema": {
+    "fields": [
+     {
+      "name": "w",
+      "type": "number"
+     },
+     {
+      "name": "mu",
+      "type": "number"
+     },
+     {
+      "name": "sd",
+      "type": "number"
+     },
+     {
+      "name": "key",
+      "type": "string"
+     },
+     {
+      "name": "label",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "model-buckets",
+   "path": "data/model-buckets.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Model report: calibration and accuracy of the Fight Model.",
+   "schema": {
+    "fields": [
+     {
+      "name": "n",
+      "type": "integer"
+     },
+     {
+      "name": "lo",
+      "type": "integer"
+     },
+     {
+      "name": "hit",
+      "type": "number"
+     },
+     {
+      "name": "pred",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "model-seasons",
+   "path": "data/model-seasons.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Model report: calibration and accuracy of the Fight Model.",
+   "schema": {
+    "fields": [
+     {
+      "name": "n",
+      "type": "integer"
+     },
+     {
+      "name": "elo",
+      "type": "number"
+     },
+     {
+      "name": "hit",
+      "type": "number"
+     },
+     {
+      "name": "red",
+      "type": "number"
+     },
+     {
+      "name": "year",
+      "type": "integer"
+     },
+     {
+      "name": "model",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "similar-fighters",
+   "path": "data/similar-fighters.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Similar fighters: the five most alike careers for each fighter.",
+   "schema": {
+    "fields": [
+     {
+      "name": "slug",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "division",
+      "type": "string"
+     },
+     {
+      "name": "matches",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     }
+    ]
+   }
+  }
+ ]
+}

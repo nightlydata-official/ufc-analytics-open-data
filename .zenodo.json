@@ -1,0 +1,44 @@
+{
+ "title": "UFC Analytics Open Data (Cage Nightly)",
+ "upload_type": "dataset",
+ "description": "<p>Weekly UFC fighter careers, Elo ratings, judges, upsets, age curves and division trends. Updated weekly from <a href=\"https://cagenightly.com\">cagenightly.com</a>.</p>",
+ "creators": [
+  {
+   "name": "Cage Nightly",
+   "affiliation": "CR OU OÜ"
+  }
+ ],
+ "license": "cc-by-4.0",
+ "access_right": "open",
+ "version": "2026.12.03",
+ "keywords": [
+  "mma",
+  "sports",
+  "tabular",
+  "ufc",
+  "sports analytics",
+  "open data"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "https://cagenightly.com/data-license",
+   "relation": "isDocumentedBy",
+   "resource_type": "dataset"
+  },
+  {
+   "identifier": "https://github.com/nightlydata-official/ufc-analytics-open-data",
+   "relation": "isIdenticalTo",
+   "resource_type": "dataset"
+  },
+  {
+   "identifier": "https://huggingface.co/datasets/nightlydata/ufc-analytics-open-data",
+   "relation": "isIdenticalTo",
+   "resource_type": "dataset"
+  },
+  {
+   "identifier": "https://www.kaggle.com/datasets/nightlydata/ufc-analytics-open-data",
+   "relation": "isIdenticalTo",
+   "resource_type": "dataset"
+  }
+ ]
+}

@@ -1,13 +1,13 @@
 slug,date,event,event_slug,winner,winner_slug,loser,p,method,round,title
-jessamyn-duke-vs-leslie-smith-ufc-2014-07-16,2014-07-16,UFC Fight Night,ufc-fight-night-cowboy-vs-miller-2014,Leslie Smith,leslie-smith,Jessamyn Duke,0.0381,KO/TKO,1,false
-gable-steveson-vs-sean-sharaf-ufc-331,2026-09-19,UFC 331,ufc-331,Sean Sharaf,sean-sharaf,Gable Steveson,0.0655,KO/TKO,1,false
-corey-anderson-vs-gian-villante-ufc-2015-04-18,2015-04-18,UFC on FOX,ufc-on-fox-machida-vs-rockhold-2015,Gian Villante,gian-villante,Corey Anderson,0.0705,KO/TKO,3,false
-cain-velasquez-vs-fabricio-werdum-ufc-188,2015-06-13,UFC 188,ufc-188,Fabricio Werdum,fabricio-werdum,Cain Velasquez,0.0879,SUB,3,true
-macy-chiasson-vs-lina-lansberg-ufc-2019-09-28,2019-09-28,UFC Fight Night,ufc-fight-night-hermansson-vs-cannonier-2019,Lina Lansberg,lina-lansberg,Macy Chiasson,0.1024,U-DEC,3,false
-mauricio-rua-vs-dan-henderson-ufc-139,2011-11-19,UFC 139,ufc-139,Dan Henderson,dan-henderson,Mauricio Rua,0.1126,U-DEC,5,false
-hu-yaozong-vs-rashad-coulter-ufc-2018-11-24,2018-11-24,UFC Fight Night,ufc-fight-night-blaydes-vs-ngannou-2-2018,Rashad Coulter,rashad-coulter,Hu Yaozong,0.1144,U-DEC,3,false
-curtis-blaydes-vs-derrick-lewis-ufc-2021-02-20,2021-02-20,UFC Fight Night,ufc-fight-night-blaydes-vs-lewis-2021,Derrick Lewis,derrick-lewis,Curtis Blaydes,0.122,KO/TKO,2,false
-roxanne-modafferi-vs-maycee-barber-ufc-246,2020-01-18,UFC 246,ufc-246,Roxanne Modafferi,roxanne-modafferi,Maycee Barber,0.1243,U-DEC,3,false
-bilal-hasan-vs-luis-gurule-ufc-334,2026-11-14,UFC 334,ufc-334,Luis Gurule,luis-gurule,Bilal Hasan,0.1266,S-DEC,3,false
-rich-franklin-vs-cung-le-ufc-2012-11-10,2012-11-10,UFC Macao,ufc-macao-franklin-vs-le-2012,Cung Le,cung-le,Rich Franklin,0.1294,KO/TKO,1,false
-gabriel-gonzaga-vs-mirko-filipovic-ufc-2015-04-11,2015-04-11,UFC Fight Night,ufc-fight-night-gonzaga-vs-cro-cop-2-2015,Mirko Filipovic,mirko-filipovic,Gabriel Gonzaga,0.1324,KO/TKO,3,false
+jessamyn-duke-vs-leslie-smith-ufc-2014-07-16,2014-07-16,UFC Fight Night,ufc-fight-night-cowboy-vs-miller-2014,Leslie Smith,leslie-smith,Jessamyn Duke,0.0389,KO/TKO,1,false
+gable-steveson-vs-sean-sharaf-ufc-331,2026-09-19,UFC 331,ufc-331,Sean Sharaf,sean-sharaf,Gable Steveson,0.0649,KO/TKO,1,false
+corey-anderson-vs-gian-villante-ufc-2015-04-18,2015-04-18,UFC on FOX,ufc-on-fox-machida-vs-rockhold-2015,Gian Villante,gian-villante,Corey Anderson,0.0706,KO/TKO,3,false
+cain-velasquez-vs-fabricio-werdum-ufc-188,2015-06-13,UFC 188,ufc-188,Fabricio Werdum,fabricio-werdum,Cain Velasquez,0.0885,SUB,3,true
+macy-chiasson-vs-lina-lansberg-ufc-2019-09-28,2019-09-28,UFC Fight Night,ufc-fight-night-hermansson-vs-cannonier-2019,Lina Lansberg,lina-lansberg,Macy Chiasson,0.1045,U-DEC,3,false
+mauricio-rua-vs-dan-henderson-ufc-139,2011-11-19,UFC 139,ufc-139,Dan Henderson,dan-henderson,Mauricio Rua,0.1096,U-DEC,5,false
+hu-yaozong-vs-rashad-coulter-ufc-2018-11-24,2018-11-24,UFC Fight Night,ufc-fight-night-blaydes-vs-ngannou-2-2018,Rashad Coulter,rashad-coulter,Hu Yaozong,0.1138,U-DEC,3,false
+curtis-blaydes-vs-derrick-lewis-ufc-2021-02-20,2021-02-20,UFC Fight Night,ufc-fight-night-blaydes-vs-lewis-2021,Derrick Lewis,derrick-lewis,Curtis Blaydes,0.1228,KO/TKO,2,false
+rich-franklin-vs-cung-le-ufc-2012-11-10,2012-11-10,UFC Macao,ufc-macao-franklin-vs-le-2012,Cung Le,cung-le,Rich Franklin,0.1239,KO/TKO,1,false
+roxanne-modafferi-vs-maycee-barber-ufc-246,2020-01-18,UFC 246,ufc-246,Roxanne Modafferi,roxanne-modafferi,Maycee Barber,0.1246,U-DEC,3,false
+bilal-hasan-vs-luis-gurule-ufc-334,2026-11-14,UFC 334,ufc-334,Luis Gurule,luis-gurule,Bilal Hasan,0.1271,S-DEC,3,false
+jamie-varner-vs-drew-dober-ufc-2014-12-13,2014-12-13,UFC on FOX,ufc-on-fox-dos-santos-vs-miocic-2014,Drew Dober,drew-dober,Jamie Varner,0.1353,SUB,1,false

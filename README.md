@@ -3,7 +3,7 @@
 
 Weekly UFC fighter careers, Elo ratings, judges, upsets, age curves and division trends. Updated every week from the live data on [cagenightly.com](https://cagenightly.com/data-license?utm_source=github).
 
-Last update: **2026-11-30** · 40 tables · License: **CC BY 4.0**
+Last update: **2026-12-03** · 40 tables · License: **CC BY 4.0**
 
 ## Tables
 
@@ -25,9 +25,9 @@ Ratings: the Cage Nightly Elo rating and peak of the top 60 in each division.
 - `data/ratings-divisions-featherweight.csv` (60 rows, 7 columns)
 - `data/ratings-divisions-bantamweight.csv` (60 rows, 7 columns)
 - `data/ratings-divisions-flyweight.csv` (45 rows, 7 columns)
-- `data/ratings-divisions-womens-bantamweight.csv` (27 rows, 7 columns)
+- `data/ratings-divisions-womens-bantamweight.csv` (24 rows, 7 columns)
 - `data/ratings-divisions-womens-flyweight.csv` (35 rows, 7 columns)
-- `data/ratings-divisions-womens-strawweight.csv` (39 rows, 7 columns)
+- `data/ratings-divisions-womens-strawweight.csv` (37 rows, 7 columns)
 
 Live JSON: https://cagenightly.com/api/open?part=ratings
 
@@ -74,7 +74,7 @@ Live JSON: https://cagenightly.com/api/open?part=odd
 ### predictions
 Predictions: every logged pre-fight pick of the Cage Nightly Fight Model and its backtest.
 
-- `data/predictions-logged.csv` (83 rows, 14 columns)
+- `data/predictions-logged.csv` (96 rows, 14 columns)
 - `data/predictions-backtest-buckets.csv` (8 rows, 4 columns)
 - `data/predictions-backtest-seasons.csv` (16 rows, 4 columns)
 
@@ -108,6 +108,8 @@ Similar fighters: the five most alike careers for each fighter.
 Live JSON: https://cagenightly.com/api/open?part=similar
 
 ## How to cite
+DOI: [10.5281/zenodo.24786143](https://doi.org/10.5281/zenodo.24786143) (Zenodo, always resolves to the latest version)
+
 
 > Source: Cage Nightly, cagenightly.com (CC BY 4.0)
 

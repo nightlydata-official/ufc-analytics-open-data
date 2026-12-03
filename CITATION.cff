@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "UFC Analytics Open Data (Cage Nightly)"
+abstract: "Weekly UFC fighter careers, Elo ratings, judges, upsets, age curves and division trends. Updated weekly from https://cagenightly.com."
+authors:
+  - name: "Cage Nightly"
+    website: "https://cagenightly.com"
+version: "2026.12.03"
+date-released: "2026-12-03"
+doi: "10.5281/zenodo.24786143"
+license: CC-BY-4.0
+url: "https://cagenightly.com/data-license"
+repository: "https://github.com/nightlydata-official/ufc-analytics-open-data"
+keywords:
+  - "mma"
+  - "sports"
+  - "tabular"
+  - "ufc"
+  - "sports analytics"
+  - "open data"
