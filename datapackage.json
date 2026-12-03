@@ -3,7 +3,7 @@
  "title": "UFC Analytics Open Data (Cage Nightly)",
  "description": "Weekly UFC fighter careers, Elo ratings, judges, upsets, age curves and division trends. Updated weekly from https://cagenightly.com.",
  "version": "2026.12.03",
- "created": "2026-12-03T14:20:29.235Z",
+ "created": "2026-12-03T14:47:47.966Z",
  "homepage": "https://cagenightly.com/data-license",
  "licenses": [
   {
@@ -44,146 +44,182 @@
     "fields": [
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "slug",
+      "description": "URL slug on the source site",
       "type": "string"
      },
      {
       "name": "division",
+      "description": "Division",
       "type": "string"
      },
      {
       "name": "country",
+      "description": "Country",
       "type": "string"
      },
      {
       "name": "rating",
+      "description": "Rating",
       "type": "integer"
      },
      {
       "name": "rating_rank",
+      "description": "Rating rank",
       "type": "integer"
      },
      {
       "name": "wins",
+      "description": "Wins",
       "type": "integer"
      },
      {
       "name": "losses",
+      "description": "Losses",
       "type": "integer"
      },
      {
       "name": "ko_wins",
+      "description": "Knockout wins",
       "type": "integer"
      },
      {
       "name": "sub_wins",
+      "description": "Submission wins",
       "type": "integer"
      },
      {
       "name": "fights_with_stats",
+      "description": "Fights with stats",
       "type": "integer"
      },
      {
       "name": "minutes",
+      "description": "Minutes",
       "type": "number"
      },
      {
       "name": "sig_landed",
+      "description": "Significant strikes landed",
       "type": "integer"
      },
      {
       "name": "sig_attempted",
+      "description": "Significant strikes attempted",
       "type": "integer"
      },
      {
       "name": "sig_absorbed",
+      "description": "Significant strikes absorbed",
       "type": "integer"
      },
      {
       "name": "opp_sig_attempted",
+      "description": "Opponent significant strikes attempted",
       "type": "integer"
      },
      {
       "name": "slpm",
+      "description": "Significant strikes landed per minute",
       "type": "number"
      },
      {
       "name": "sapm",
+      "description": "Significant strikes absorbed per minute",
       "type": "number"
      },
      {
       "name": "sig_accuracy",
+      "description": "Significant strikes accuracy",
       "type": "number"
      },
      {
       "name": "sig_defense",
+      "description": "Significant strikes defense",
       "type": "number"
      },
      {
       "name": "td_landed",
+      "description": "Takedowns landed",
       "type": "integer"
      },
      {
       "name": "td_attempted",
+      "description": "Takedowns attempted",
       "type": "integer"
      },
      {
       "name": "td_per15",
+      "description": "Takedowns per 15",
       "type": "number"
      },
      {
       "name": "td_defense",
+      "description": "Takedowns defense",
       "type": "number"
      },
      {
       "name": "knockdowns",
+      "description": "Knockdowns",
       "type": "integer"
      },
      {
       "name": "knockdowns_suffered",
+      "description": "Knockdowns suffered",
       "type": "integer"
      },
      {
       "name": "control_share",
+      "description": "Control share",
       "type": "number"
      },
      {
       "name": "sub_attempts",
+      "description": "Submission attempts",
       "type": "integer"
      },
      {
       "name": "head_landed",
+      "description": "Head landed",
       "type": "integer"
      },
      {
       "name": "body_landed",
+      "description": "Body landed",
       "type": "integer"
      },
      {
       "name": "leg_landed",
+      "description": "Leg landed",
       "type": "integer"
      },
      {
       "name": "distance_landed",
+      "description": "Distance landed",
       "type": "integer"
      },
      {
       "name": "clinch_landed",
+      "description": "Clinch landed",
       "type": "integer"
      },
      {
       "name": "ground_landed",
+      "description": "Ground landed",
       "type": "integer"
      },
      {
       "name": "last_fight",
+      "description": "Last fight",
       "type": "string"
      },
      {
       "name": "url",
+      "description": "Page with more detail on the source site",
       "type": "string"
      }
     ]
@@ -200,30 +236,37 @@
     "fields": [
      {
       "name": "rank",
+      "description": "Rank",
       "type": "integer"
      },
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "slug",
+      "description": "URL slug on the source site",
       "type": "string"
      },
      {
       "name": "url",
+      "description": "Page with more detail on the source site",
       "type": "string"
      },
      {
       "name": "rating",
+      "description": "Rating",
       "type": "integer"
      },
      {
       "name": "peak",
+      "description": "Peak",
       "type": "integer"
      },
      {
       "name": "lastFight",
+      "description": "Last fight",
       "type": "string"
      }
     ]
@@ -240,30 +283,37 @@
     "fields": [
      {
       "name": "rank",
+      "description": "Rank",
       "type": "integer"
      },
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "slug",
+      "description": "URL slug on the source site",
       "type": "string"
      },
      {
       "name": "url",
+      "description": "Page with more detail on the source site",
       "type": "string"
      },
      {
       "name": "rating",
+      "description": "Rating",
       "type": "integer"
      },
      {
       "name": "peak",
+      "description": "Peak",
       "type": "integer"
      },
      {
       "name": "lastFight",
+      "description": "Last fight",
       "type": "string"
      }
     ]
@@ -280,30 +330,37 @@
     "fields": [
      {
       "name": "rank",
+      "description": "Rank",
       "type": "integer"
      },
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "slug",
+      "description": "URL slug on the source site",
       "type": "string"
      },
      {
       "name": "url",
+      "description": "Page with more detail on the source site",
       "type": "string"
      },
      {
       "name": "rating",
+      "description": "Rating",
       "type": "integer"
      },
      {
       "name": "peak",
+      "description": "Peak",
       "type": "integer"
      },
      {
       "name": "lastFight",
+      "description": "Last fight",
       "type": "string"
      }
     ]
@@ -320,30 +377,37 @@
     "fields": [
      {
       "name": "rank",
+      "description": "Rank",
       "type": "integer"
      },
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "slug",
+      "description": "URL slug on the source site",
       "type": "string"
      },
      {
       "name": "url",
+      "description": "Page with more detail on the source site",
       "type": "string"
      },
      {
       "name": "rating",
+      "description": "Rating",
       "type": "integer"
      },
      {
       "name": "peak",
+      "description": "Peak",
       "type": "integer"
      },
      {
       "name": "lastFight",
+      "description": "Last fight",
       "type": "string"
      }
     ]
@@ -360,30 +424,37 @@
     "fields": [
      {
       "name": "rank",
+      "description": "Rank",
       "type": "integer"
      },
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "slug",
+      "description": "URL slug on the source site",
       "type": "string"
      },
      {
       "name": "url",
+      "description": "Page with more detail on the source site",
       "type": "string"
      },
      {
       "name": "rating",
+      "description": "Rating",
       "type": "integer"
      },
      {
       "name": "peak",
+      "description": "Peak",
       "type": "integer"
      },
      {
       "name": "lastFight",
+      "description": "Last fight",
       "type": "string"
      }
     ]
@@ -400,30 +471,37 @@
     "fields": [
      {
       "name": "rank",
+      "description": "Rank",
       "type": "integer"
      },
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "slug",
+      "description": "URL slug on the source site",
       "type": "string"
      },
      {
       "name": "url",
+      "description": "Page with more detail on the source site",
       "type": "string"
      },
      {
       "name": "rating",
+      "description": "Rating",
       "type": "integer"
      },
      {
       "name": "peak",
+      "description": "Peak",
       "type": "integer"
      },
      {
       "name": "lastFight",
+      "description": "Last fight",
       "type": "string"
      }
     ]
@@ -440,30 +518,37 @@
     "fields": [
      {
       "name": "rank",
+      "description": "Rank",
       "type": "integer"
      },
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "slug",
+      "description": "URL slug on the source site",
       "type": "string"
      },
      {
       "name": "url",
+      "description": "Page with more detail on the source site",
       "type": "string"
      },
      {
       "name": "rating",
+      "description": "Rating",
       "type": "integer"
      },
      {
       "name": "peak",
+      "description": "Peak",
       "type": "integer"
      },
      {
       "name": "lastFight",
+      "description": "Last fight",
       "type": "string"
      }
     ]
@@ -480,30 +565,37 @@
     "fields": [
      {
       "name": "rank",
+      "description": "Rank",
       "type": "integer"
      },
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "slug",
+      "description": "URL slug on the source site",
       "type": "string"
      },
      {
       "name": "url",
+      "description": "Page with more detail on the source site",
       "type": "string"
      },
      {
       "name": "rating",
+      "description": "Rating",
       "type": "integer"
      },
      {
       "name": "peak",
+      "description": "Peak",
       "type": "integer"
      },
      {
       "name": "lastFight",
+      "description": "Last fight",
       "type": "string"
      }
     ]
@@ -520,30 +612,37 @@
     "fields": [
      {
       "name": "rank",
+      "description": "Rank",
       "type": "integer"
      },
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "slug",
+      "description": "URL slug on the source site",
       "type": "string"
      },
      {
       "name": "url",
+      "description": "Page with more detail on the source site",
       "type": "string"
      },
      {
       "name": "rating",
+      "description": "Rating",
       "type": "integer"
      },
      {
       "name": "peak",
+      "description": "Peak",
       "type": "integer"
      },
      {
       "name": "lastFight",
+      "description": "Last fight",
       "type": "string"
      }
     ]
@@ -560,30 +659,37 @@
     "fields": [
      {
       "name": "rank",
+      "description": "Rank",
       "type": "integer"
      },
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "slug",
+      "description": "URL slug on the source site",
       "type": "string"
      },
      {
       "name": "url",
+      "description": "Page with more detail on the source site",
       "type": "string"
      },
      {
       "name": "rating",
+      "description": "Rating",
       "type": "integer"
      },
      {
       "name": "peak",
+      "description": "Peak",
       "type": "integer"
      },
      {
       "name": "lastFight",
+      "description": "Last fight",
       "type": "string"
      }
     ]
@@ -600,30 +706,37 @@
     "fields": [
      {
       "name": "rank",
+      "description": "Rank",
       "type": "integer"
      },
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "slug",
+      "description": "URL slug on the source site",
       "type": "string"
      },
      {
       "name": "url",
+      "description": "Page with more detail on the source site",
       "type": "string"
      },
      {
       "name": "rating",
+      "description": "Rating",
       "type": "integer"
      },
      {
       "name": "peak",
+      "description": "Peak",
       "type": "integer"
      },
      {
       "name": "lastFight",
+      "description": "Last fight",
       "type": "string"
      }
     ]
@@ -640,34 +753,42 @@
     "fields": [
      {
       "name": "division",
+      "description": "Division",
       "type": "string"
      },
      {
       "name": "season",
+      "description": "Season (year the season starts or is played)",
       "type": "integer"
      },
      {
       "name": "fights",
+      "description": "Fights",
       "type": "integer"
      },
      {
       "name": "ko_tko",
+      "description": "Knockout TKO",
       "type": "integer"
      },
      {
       "name": "submissions",
+      "description": "Submissions",
       "type": "integer"
      },
      {
       "name": "decisions",
+      "description": "Decisions",
       "type": "integer"
      },
      {
       "name": "avg_minutes",
+      "description": "Average minutes",
       "type": "number"
      },
      {
       "name": "fight_of_the_night",
+      "description": "Fight of the night",
       "type": "integer"
      }
     ]
@@ -684,138 +805,172 @@
     "fields": [
      {
       "name": "judge",
+      "description": "Judge",
       "type": "string"
      },
      {
       "name": "url",
+      "description": "Page with more detail on the source site",
       "type": "string"
      },
      {
       "name": "cards",
+      "description": "Cards",
       "type": "integer"
      },
      {
       "name": "first_year",
+      "description": "First year",
       "type": "integer"
      },
      {
       "name": "last_year",
+      "description": "Last year",
       "type": "integer"
      },
      {
       "name": "main_jurisdiction",
+      "description": "Main jurisdiction",
       "type": "string"
      },
      {
       "name": "dissent_cards",
+      "description": "Dissent cards",
       "type": "integer"
      },
      {
       "name": "dissent_rate",
+      "description": "Dissent rate",
       "type": "number"
      },
      {
       "name": "dissent_rate_adjusted",
+      "description": "Dissent rate adjusted",
       "type": "number"
      },
      {
       "name": "dissent_ci_low",
+      "description": "Dissent confidence interval low",
       "type": "number"
      },
      {
       "name": "dissent_ci_high",
+      "description": "Dissent confidence interval high",
       "type": "number"
      },
      {
       "name": "split_decisions",
+      "description": "Split decisions",
       "type": "integer"
      },
      {
       "name": "split_minority_cards",
+      "description": "Split minority cards",
       "type": "integer"
      },
      {
       "name": "split_minority_rate",
+      "description": "Split minority rate",
       "type": "number"
      },
      {
       "name": "split_minority_ci_low",
+      "description": "Split minority confidence interval low",
       "type": "number"
      },
      {
       "name": "split_minority_ci_high",
+      "description": "Split minority confidence interval high",
       "type": "number"
      },
      {
       "name": "stat_sheet_agreement",
+      "description": "Stat sheet agreement",
       "type": "number"
      },
      {
       "name": "stat_sheet_cards",
+      "description": "Stat sheet cards",
       "type": "integer"
      },
      {
       "name": "stat_sheet_lean_vs_colleagues",
+      "description": "Stat sheet lean vs colleagues",
       "type": "number"
      },
      {
       "name": "favourite_lean",
+      "description": "Favourite lean",
       "type": "number"
      },
      {
       "name": "favourite_lean_ci_low",
+      "description": "Favourite lean confidence interval low",
       "type": "number"
      },
      {
       "name": "favourite_lean_ci_high",
+      "description": "Favourite lean confidence interval high",
       "type": "number"
      },
      {
       "name": "favourite_fights",
+      "description": "Favourite fights",
       "type": "integer"
      },
      {
       "name": "home_lean",
+      "description": "Home lean",
       "type": "number"
      },
      {
       "name": "home_lean_ci_low",
+      "description": "Home lean confidence interval low",
       "type": "number"
      },
      {
       "name": "home_lean_ci_high",
+      "description": "Home lean confidence interval high",
       "type": "number"
      },
      {
       "name": "home_fights",
+      "description": "Home fights",
       "type": "integer"
      },
      {
       "name": "champion_lean",
+      "description": "Champion lean",
       "type": "number"
      },
      {
       "name": "champion_fights",
+      "description": "Champion fights",
       "type": "integer"
      },
      {
       "name": "full_length_cards",
+      "description": "Full length cards",
       "type": "integer"
      },
      {
       "name": "cards_with_10_8",
+      "description": "Cards with 10 8",
       "type": "integer"
      },
      {
       "name": "ten_eight_index",
+      "description": "Ten eight index",
       "type": "number"
      },
      {
       "name": "close_fight_cards",
+      "description": "Close fight cards",
       "type": "integer"
      },
      {
       "name": "wide_in_close_index",
+      "description": "Wide in close index",
       "type": "number"
      }
     ]
@@ -832,54 +987,67 @@
     "fields": [
      {
       "name": "n",
+      "description": "Count",
       "type": "integer"
      },
      {
       "name": "dq",
+      "description": "Dq",
       "type": "integer"
      },
      {
       "name": "ko",
+      "description": "Knockout",
       "type": "number"
      },
      {
       "name": "exp",
+      "description": "Expected",
       "type": "number"
      },
      {
       "name": "fin",
+      "description": "Fin",
       "type": "number"
      },
      {
       "name": "sub",
+      "description": "Submission",
       "type": "number"
      },
      {
       "name": "last",
+      "description": "Last",
       "type": "integer"
      },
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "r1ko",
+      "description": "Round 1ko",
       "type": "integer"
      },
      {
       "name": "cmp_n",
+      "description": "Cmp count",
       "type": "integer"
      },
      {
       "name": "first",
+      "description": "First",
       "type": "integer"
      },
      {
       "name": "events",
+      "description": "Events",
       "type": "integer"
      },
      {
       "name": "excess_ci",
+      "description": "Excess confidence interval",
       "type": "number"
      }
     ]
@@ -896,26 +1064,32 @@
     "fields": [
      {
       "name": "age",
+      "description": "Age",
       "type": "integer"
      },
      {
       "name": "n",
+      "description": "Count",
       "type": "integer"
      },
      {
       "name": "win",
+      "description": "Win",
       "type": "number"
      },
      {
       "name": "slpm",
+      "description": "Significant strikes landed per minute",
       "type": "number"
      },
      {
       "name": "sapm",
+      "description": "Significant strikes absorbed per minute",
       "type": "number"
      },
      {
       "name": "kol",
+      "description": "Knockout losses",
       "type": "number"
      }
     ]
@@ -932,14 +1106,17 @@
     "fields": [
      {
       "name": "bk",
+      "description": "Bk",
       "type": "integer"
      },
      {
       "name": "n",
+      "description": "Count",
       "type": "integer"
      },
      {
       "name": "young",
+      "description": "Young",
       "type": "number"
      }
     ]
@@ -956,38 +1133,47 @@
     "fields": [
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "fslug",
+      "description": "Fslug",
       "type": "string"
      },
      {
       "name": "age",
+      "description": "Age",
       "type": "integer"
      },
      {
       "name": "days",
+      "description": "Days",
       "type": "integer"
      },
      {
       "name": "opp",
+      "description": "Opponent",
       "type": "string"
      },
      {
       "name": "slug",
+      "description": "URL slug on the source site",
       "type": "string"
      },
      {
       "name": "method",
+      "description": "Method",
       "type": "string"
      },
      {
       "name": "date",
+      "description": "Date",
       "type": "string"
      },
      {
       "name": "title_fight",
+      "description": "Title fight",
       "type": "boolean"
      }
     ]
@@ -1004,62 +1190,77 @@
     "fields": [
      {
       "name": "division",
+      "description": "Division",
       "type": "string"
      },
      {
       "name": "peak.age",
+      "description": "Peak: age",
       "type": "integer"
      },
      {
       "name": "peak.n",
+      "description": "Peak: count",
       "type": "integer"
      },
      {
       "name": "peak.win",
+      "description": "Peak: win",
       "type": "number"
      },
      {
       "name": "peak.slpm",
+      "description": "Peak: significant strikes landed per minute",
       "type": "number"
      },
      {
       "name": "peak.sapm",
+      "description": "Peak: significant strikes absorbed per minute",
       "type": "number"
      },
      {
       "name": "peak.kol",
+      "description": "Peak: knockout losses",
       "type": "number"
      },
      {
       "name": "n",
+      "description": "Count",
       "type": "integer"
      },
      {
       "name": "at35.age",
+      "description": "At 35: age",
       "type": "integer"
      },
      {
       "name": "at35.n",
+      "description": "At 35: count",
       "type": "integer"
      },
      {
       "name": "at35.win",
+      "description": "At 35: win",
       "type": "number"
      },
      {
       "name": "at35.slpm",
+      "description": "At 35: significant strikes landed per minute",
       "type": "number"
      },
      {
       "name": "at35.sapm",
+      "description": "At 35: significant strikes absorbed per minute",
       "type": "number"
      },
      {
       "name": "at35.kol",
+      "description": "At 35: knockout losses",
       "type": "number"
      },
      {
       "name": "at35",
+      "description": "At 35",
       "type": "string"
      }
     ]
@@ -1076,30 +1277,37 @@
     "fields": [
      {
       "name": "city",
+      "description": "City",
       "type": "string"
      },
      {
       "name": "country",
+      "description": "Country",
       "type": "string"
      },
      {
       "name": "n",
+      "description": "Count",
       "type": "integer"
      },
      {
       "name": "ko",
+      "description": "Knockout",
       "type": "number"
      },
      {
       "name": "sub",
+      "description": "Submission",
       "type": "number"
      },
      {
       "name": "dec",
+      "description": "Decision",
       "type": "number"
      },
      {
       "name": "mins",
+      "description": "Minutes",
       "type": "number"
      }
     ]
@@ -1116,26 +1324,32 @@
     "fields": [
      {
       "name": "city",
+      "description": "City",
       "type": "string"
      },
      {
       "name": "n",
+      "description": "Count",
       "type": "integer"
      },
      {
       "name": "ko",
+      "description": "Knockout",
       "type": "number"
      },
      {
       "name": "mins",
+      "description": "Minutes",
       "type": "number"
      },
      {
       "name": "dist",
+      "description": "Dist",
       "type": "number"
      },
      {
       "name": "drop",
+      "description": "Drop",
       "type": "number"
      }
     ]
@@ -1152,14 +1366,17 @@
     "fields": [
      {
       "name": "country",
+      "description": "Country",
       "type": "string"
      },
      {
       "name": "n",
+      "description": "Count",
       "type": "integer"
      },
      {
       "name": "pct",
+      "description": "Percentage",
       "type": "number"
      }
     ]
@@ -1176,38 +1393,47 @@
     "fields": [
      {
       "name": "referee",
+      "description": "Referee",
       "type": "string"
      },
      {
       "name": "n",
+      "description": "Count",
       "type": "integer"
      },
      {
       "name": "fin",
+      "description": "Fin",
       "type": "number"
      },
      {
       "name": "ko",
+      "description": "Knockout",
       "type": "number"
      },
      {
       "name": "dec",
+      "description": "Decision",
       "type": "number"
      },
      {
       "name": "r1s",
+      "description": "Round 1s",
       "type": "integer"
      },
      {
       "name": "first",
+      "description": "First",
       "type": "integer"
      },
      {
       "name": "last",
+      "description": "Last",
       "type": "integer"
      },
      {
       "name": "night",
+      "description": "Night",
       "type": "number"
      }
     ]
@@ -1224,22 +1450,27 @@
     "fields": [
      {
       "name": "judge",
+      "description": "Judge",
       "type": "string"
      },
      {
       "name": "cards",
+      "description": "Cards",
       "type": "integer"
      },
      {
       "name": "splits",
+      "description": "Splits",
       "type": "integer"
      },
      {
       "name": "dissent",
+      "description": "Dissent",
       "type": "integer"
      },
      {
       "name": "rate",
+      "description": "Rate",
       "type": "number"
      }
     ]
@@ -1256,50 +1487,62 @@
     "fields": [
      {
       "name": "slug",
+      "description": "URL slug on the source site",
       "type": "string"
      },
      {
       "name": "date",
+      "description": "Date",
       "type": "string"
      },
      {
       "name": "event",
+      "description": "Event",
       "type": "string"
      },
      {
       "name": "method",
+      "description": "Method",
       "type": "string"
      },
      {
       "name": "details",
+      "description": "Details",
       "type": "string"
      },
      {
       "name": "winner",
+      "description": "Winner",
       "type": "string"
      },
      {
       "name": "winner_slug",
+      "description": "Winner URL slug",
       "type": "string"
      },
      {
       "name": "loser",
+      "description": "Loser",
       "type": "string"
      },
      {
       "name": "loser_slug",
+      "description": "Loser URL slug",
       "type": "string"
      },
      {
       "name": "ws",
+      "description": "Ws",
       "type": "integer"
      },
      {
       "name": "ls",
+      "description": "Ls",
       "type": "integer"
      },
      {
       "name": "gap",
+      "description": "Gap",
       "type": "integer"
      }
     ]
@@ -1316,38 +1559,47 @@
     "fields": [
      {
       "name": "slug",
+      "description": "URL slug on the source site",
       "type": "string"
      },
      {
       "name": "date",
+      "description": "Date",
       "type": "string"
      },
      {
       "name": "event",
+      "description": "Event",
       "type": "string"
      },
      {
       "name": "winner",
+      "description": "Winner",
       "type": "string"
      },
      {
       "name": "winner_slug",
+      "description": "Winner URL slug",
       "type": "string"
      },
      {
       "name": "loser",
+      "description": "Loser",
       "type": "string"
      },
      {
       "name": "method",
+      "description": "Method",
       "type": "string"
      },
      {
       "name": "end_round",
+      "description": "End round",
       "type": "integer"
      },
      {
       "name": "kds",
+      "description": "Knockdowns",
       "type": "integer"
      }
     ]
@@ -1364,22 +1616,27 @@
     "fields": [
      {
       "name": "y",
+      "description": "Y",
       "type": "integer"
      },
      {
       "name": "n",
+      "description": "Count",
       "type": "integer"
      },
      {
       "name": "ko",
+      "description": "Knockout",
       "type": "number"
      },
      {
       "name": "sub",
+      "description": "Submission",
       "type": "number"
      },
      {
       "name": "dec",
+      "description": "Decision",
       "type": "number"
      }
     ]
@@ -1396,14 +1653,17 @@
     "fields": [
      {
       "name": "r",
+      "description": "Round",
       "type": "integer"
      },
      {
       "name": "ko",
+      "description": "Knockout",
       "type": "integer"
      },
      {
       "name": "sub",
+      "description": "Submission",
       "type": "integer"
      }
     ]
@@ -1420,58 +1680,72 @@
     "fields": [
      {
       "name": "fight_slug",
+      "description": "Fight URL slug",
       "type": "string"
      },
      {
       "name": "red",
+      "description": "Red",
       "type": "string"
      },
      {
       "name": "blue",
+      "description": "Blue",
       "type": "string"
      },
      {
       "name": "event",
+      "description": "Event",
       "type": "string"
      },
      {
       "name": "event_slug",
+      "description": "Event URL slug",
       "type": "string"
      },
      {
       "name": "date",
+      "description": "Date",
       "type": "string"
      },
      {
       "name": "p_red",
+      "description": "Probability red",
       "type": "number"
      },
      {
       "name": "model",
+      "description": "Model",
       "type": "string"
      },
      {
       "name": "first_logged_at",
+      "description": "First logged at",
       "type": "string"
      },
      {
       "name": "logged_at",
+      "description": "Logged at",
       "type": "string"
      },
      {
       "name": "status",
+      "description": "Status",
       "type": "integer"
      },
      {
       "name": "method",
+      "description": "Method",
       "type": "string"
      },
      {
       "name": "title",
+      "description": "Title",
       "type": "boolean"
      },
      {
       "name": "winner",
+      "description": "Winner",
       "type": "string"
      }
     ]
@@ -1488,18 +1762,22 @@
     "fields": [
      {
       "name": "lo",
+      "description": "Low",
       "type": "integer"
      },
      {
       "name": "n",
+      "description": "Count",
       "type": "integer"
      },
      {
       "name": "pred",
+      "description": "Pred",
       "type": "number"
      },
      {
       "name": "hit",
+      "description": "Hit",
       "type": "number"
      }
     ]
@@ -1516,18 +1794,22 @@
     "fields": [
      {
       "name": "year",
+      "description": "Year",
       "type": "integer"
      },
      {
       "name": "n",
+      "description": "Count",
       "type": "integer"
      },
      {
       "name": "hit",
+      "description": "Hit",
       "type": "number"
      },
      {
       "name": "brier",
+      "description": "Brier",
       "type": "number"
      }
     ]
@@ -1544,18 +1826,22 @@
     "fields": [
      {
       "name": "k",
+      "description": "K value",
       "type": "string"
      },
      {
       "name": "n",
+      "description": "Count",
       "type": "integer"
      },
      {
       "name": "hit",
+      "description": "Hit",
       "type": "number"
      },
      {
       "name": "brier",
+      "description": "Brier",
       "type": "number"
      }
     ]
@@ -1572,18 +1858,22 @@
     "fields": [
      {
       "name": "k",
+      "description": "K value",
       "type": "string"
      },
      {
       "name": "n",
+      "description": "Count",
       "type": "integer"
      },
      {
       "name": "hit",
+      "description": "Hit",
       "type": "number"
      },
      {
       "name": "brier",
+      "description": "Brier",
       "type": "number"
      }
     ]
@@ -1600,18 +1890,22 @@
     "fields": [
      {
       "name": "k",
+      "description": "K value",
       "type": "string"
      },
      {
       "name": "n",
+      "description": "Count",
       "type": "integer"
      },
      {
       "name": "hit",
+      "description": "Hit",
       "type": "number"
      },
      {
       "name": "brier",
+      "description": "Brier",
       "type": "number"
      }
     ]
@@ -1628,14 +1922,17 @@
     "fields": [
      {
       "name": "who",
+      "description": "Who",
       "type": "string"
      },
      {
       "name": "method",
+      "description": "Method",
       "type": "string"
      },
      {
       "name": "n",
+      "description": "Count",
       "type": "integer"
      }
     ]
@@ -1652,46 +1949,57 @@
     "fields": [
      {
       "name": "slug",
+      "description": "URL slug on the source site",
       "type": "string"
      },
      {
       "name": "date",
+      "description": "Date",
       "type": "string"
      },
      {
       "name": "event",
+      "description": "Event",
       "type": "string"
      },
      {
       "name": "event_slug",
+      "description": "Event URL slug",
       "type": "string"
      },
      {
       "name": "winner",
+      "description": "Winner",
       "type": "string"
      },
      {
       "name": "winner_slug",
+      "description": "Winner URL slug",
       "type": "string"
      },
      {
       "name": "loser",
+      "description": "Loser",
       "type": "string"
      },
      {
       "name": "p",
+      "description": "Probability",
       "type": "number"
      },
      {
       "name": "method",
+      "description": "Method",
       "type": "string"
      },
      {
       "name": "round",
+      "description": "Round",
       "type": "integer"
      },
      {
       "name": "title",
+      "description": "Title",
       "type": "boolean"
      }
     ]
@@ -1708,22 +2016,27 @@
     "fields": [
      {
       "name": "w",
+      "description": "Wins",
       "type": "number"
      },
      {
       "name": "mu",
+      "description": "Mean",
       "type": "number"
      },
      {
       "name": "sd",
+      "description": "Standard deviation",
       "type": "number"
      },
      {
       "name": "key",
+      "description": "Key",
       "type": "string"
      },
      {
       "name": "label",
+      "description": "Label",
       "type": "string"
      }
     ]
@@ -1740,18 +2053,22 @@
     "fields": [
      {
       "name": "n",
+      "description": "Count",
       "type": "integer"
      },
      {
       "name": "lo",
+      "description": "Low",
       "type": "integer"
      },
      {
       "name": "hit",
+      "description": "Hit",
       "type": "number"
      },
      {
       "name": "pred",
+      "description": "Pred",
       "type": "number"
      }
     ]
@@ -1768,26 +2085,32 @@
     "fields": [
      {
       "name": "n",
+      "description": "Count",
       "type": "integer"
      },
      {
       "name": "elo",
+      "description": "Elo rating",
       "type": "number"
      },
      {
       "name": "hit",
+      "description": "Hit",
       "type": "number"
      },
      {
       "name": "red",
+      "description": "Red",
       "type": "number"
      },
      {
       "name": "year",
+      "description": "Year",
       "type": "integer"
      },
      {
       "name": "model",
+      "description": "Model",
       "type": "number"
      }
     ]
@@ -1804,22 +2127,27 @@
     "fields": [
      {
       "name": "slug",
+      "description": "URL slug on the source site",
       "type": "string"
      },
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "division",
+      "description": "Division",
       "type": "string"
      },
      {
       "name": "matches",
+      "description": "Matches",
       "type": "string"
      },
      {
       "name": "url",
+      "description": "Page with more detail on the source site",
       "type": "string"
      }
     ]
