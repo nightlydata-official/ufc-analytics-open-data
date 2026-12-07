@@ -3,7 +3,7 @@
 
 Weekly UFC fighter careers, Elo ratings, judges, upsets, age curves and division trends. Updated every week from the live data on [cagenightly.com](https://cagenightly.com/data-license?utm_source=github).
 
-Last update: **2026-12-03** · 40 tables · License: **CC BY 4.0**
+Last update: **2026-12-07** · 40 tables · License: **CC BY 4.0**
 
 ## Quick start
 
@@ -36,7 +36,7 @@ ds = load_dataset("nightlydata/ufc-analytics-open-data", "careers-fighters")
 ### careers
 Fighter careers: UFC record and per-minute striking, wrestling and control numbers for every active fighter.
 
-- `data/careers-fighters.csv` (732 rows, 36 columns)
+- `data/careers-fighters.csv` (734 rows, 36 columns)
 
 Live JSON: https://cagenightly.com/api/open?part=careers
 
@@ -44,7 +44,7 @@ Live JSON: https://cagenightly.com/api/open?part=careers
 Ratings: the Cage Nightly Elo rating and peak of the top 60 in each division.
 
 - `data/ratings-divisions-heavyweight.csv` (48 rows, 7 columns)
-- `data/ratings-divisions-light-heavyweight.csv` (48 rows, 7 columns)
+- `data/ratings-divisions-light-heavyweight.csv` (50 rows, 7 columns)
 - `data/ratings-divisions-middleweight.csv` (60 rows, 7 columns)
 - `data/ratings-divisions-welterweight.csv` (60 rows, 7 columns)
 - `data/ratings-divisions-lightweight.csv` (60 rows, 7 columns)
@@ -52,8 +52,8 @@ Ratings: the Cage Nightly Elo rating and peak of the top 60 in each division.
 - `data/ratings-divisions-bantamweight.csv` (60 rows, 7 columns)
 - `data/ratings-divisions-flyweight.csv` (45 rows, 7 columns)
 - `data/ratings-divisions-womens-bantamweight.csv` (24 rows, 7 columns)
-- `data/ratings-divisions-womens-flyweight.csv` (35 rows, 7 columns)
-- `data/ratings-divisions-womens-strawweight.csv` (37 rows, 7 columns)
+- `data/ratings-divisions-womens-flyweight.csv` (34 rows, 7 columns)
+- `data/ratings-divisions-womens-strawweight.csv` (39 rows, 7 columns)
 
 Live JSON: https://cagenightly.com/api/open?part=ratings
 
@@ -67,7 +67,7 @@ Live JSON: https://cagenightly.com/api/open?part=divisions
 ### judges
 Judges and referees: scoring tendencies, dissent rate and the stoppage profile of each referee.
 
-- `data/judges-judges.csv` (65 rows, 34 columns)
+- `data/judges-judges.csv` (66 rows, 34 columns)
 - `data/judges-referees.csv` (25 rows, 13 columns)
 
 Live JSON: https://cagenightly.com/api/open?part=judges
@@ -100,7 +100,7 @@ Live JSON: https://cagenightly.com/api/open?part=odd
 ### predictions
 Predictions: every logged pre-fight pick of the Cage Nightly Fight Model and its backtest.
 
-- `data/predictions-logged.csv` (96 rows, 14 columns)
+- `data/predictions-logged.csv` (97 rows, 14 columns)
 - `data/predictions-backtest-buckets.csv` (8 rows, 4 columns)
 - `data/predictions-backtest-seasons.csv` (16 rows, 4 columns)
 
@@ -129,7 +129,7 @@ Live JSON: https://cagenightly.com/api/open?part=model
 ### similar
 Similar fighters: the five most alike careers for each fighter.
 
-- `data/similar-fighters.csv` (1503 rows, 5 columns)
+- `data/similar-fighters.csv` (1504 rows, 5 columns)
 
 Live JSON: https://cagenightly.com/api/open?part=similar
 

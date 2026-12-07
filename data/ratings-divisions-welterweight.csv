@@ -1,9 +1,9 @@
 rank,name,slug,url,rating,peak,lastFight
 1,Islam Makhachev,islam-makhachev,https://cagenightly.com/fighters/islam-makhachev,1755,1756,2026-08-15
 2,Michael Morales,michael-morales,https://cagenightly.com/fighters/michael-morales,1653,1653,2025-11-15
-3,Carlos Prates,carlos-prates,https://cagenightly.com/fighters/carlos-prates,1642,1642,2026-05-02
-4,Max Holloway,max-holloway,https://cagenightly.com/fighters/max-holloway,1636,1700,2026-07-11
-5,Ian Machado Garry,ian-machado-garry,https://cagenightly.com/fighters/ian-machado-garry,1633,1645,2026-08-15
+3,Ian Machado Garry,ian-machado-garry,https://cagenightly.com/fighters/ian-machado-garry,1649,1649,2026-12-05
+4,Carlos Prates,carlos-prates,https://cagenightly.com/fighters/carlos-prates,1642,1642,2026-05-02
+5,Max Holloway,max-holloway,https://cagenightly.com/fighters/max-holloway,1636,1700,2026-07-11
 6,Sean Brady,sean-brady,https://cagenightly.com/fighters/sean-brady,1622,1631,2026-05-09
 7,Leon Edwards,leon-edwards,https://cagenightly.com/fighters/leon-edwards,1620,1685,2025-11-15
 8,Jack Della Maddalena,jack-della-maddalena,https://cagenightly.com/fighters/jack-della-maddalena,1620,1654,2026-05-02
@@ -30,13 +30,13 @@ rank,name,slug,url,rating,peak,lastFight
 29,Geoff Neal,geoff-neal,https://cagenightly.com/fighters/geoff-neal,1543,1604,2026-02-21
 29,Daniel Rodriguez,daniel-rodriguez,https://cagenightly.com/fighters/daniel-rodriguez,1543,1582,2026-08-01
 31,Ignacio Bahamondes,ignacio-bahamondes,https://cagenightly.com/fighters/ignacio-bahamondes,1542,1567,2026-09-12
-32,Yaroslav Amosov,yaroslav-amosov,https://cagenightly.com/fighters/yaroslav-amosov,1541,1541,2026-05-09
-33,Elizeu Zaleski dos Santos,elizeu-zaleski-dos-santos,https://cagenightly.com/fighters/elizeu-zaleski-dos-santos,1534,1591,2025-08-02
-34,Khaos Williams,khaos-williams,https://cagenightly.com/fighters/khaos-williams,1533,1581,2026-10-03
-35,Santiago Ponzinibbio,santiago-ponzinibbio,https://cagenightly.com/fighters/santiago-ponzinibbio,1528,1610,2026-07-25
-36,Jonathan Micallef,jonathan-micallef,https://cagenightly.com/fighters/jonathan-micallef,1525,1525,2026-05-02
-37,Jean-Paul Lebosnoyani,jean-paul-lebosnoyani,https://cagenightly.com/fighters/jean-paul-lebosnoyani,1525,1525,2026-10-31
-38,Muslim Salikhov,muslim-salikhov,https://cagenightly.com/fighters/muslim-salikhov,1523,1568,2026-09-12
+32,Elizeu Zaleski dos Santos,elizeu-zaleski-dos-santos,https://cagenightly.com/fighters/elizeu-zaleski-dos-santos,1534,1591,2025-08-02
+33,Khaos Williams,khaos-williams,https://cagenightly.com/fighters/khaos-williams,1533,1581,2026-10-03
+34,Santiago Ponzinibbio,santiago-ponzinibbio,https://cagenightly.com/fighters/santiago-ponzinibbio,1528,1610,2026-07-25
+35,Jonathan Micallef,jonathan-micallef,https://cagenightly.com/fighters/jonathan-micallef,1525,1525,2026-05-02
+36,Jean-Paul Lebosnoyani,jean-paul-lebosnoyani,https://cagenightly.com/fighters/jean-paul-lebosnoyani,1525,1525,2026-10-31
+37,Muslim Salikhov,muslim-salikhov,https://cagenightly.com/fighters/muslim-salikhov,1523,1568,2026-09-12
+38,Yaroslav Amosov,yaroslav-amosov,https://cagenightly.com/fighters/yaroslav-amosov,1518,1541,2026-12-05
 39,Jack Hermansson,jack-hermansson,https://cagenightly.com/fighters/jack-hermansson,1517,1579,2025-11-22
 40,Nicolas Dalby,nicolas-dalby,https://cagenightly.com/fighters/nicolas-dalby,1515,1533,2025-11-22
 41,Punahele Soriano,punahele-soriano,https://cagenightly.com/fighters/punahele-soriano,1513,1529,2026-09-05
@@ -44,18 +44,18 @@ rank,name,slug,url,rating,peak,lastFight
 43,Tahir Abdullayev,tahir-abdullayev,https://cagenightly.com/fighters/tahir-abdullayev,1512,1512,2026-11-21
 44,Ty Miller,ty-miller,https://cagenightly.com/fighters/ty-miller,1508,1508,2026-08-08
 45,Jose Souza,jose-souza,https://cagenightly.com/fighters/jose-souza,1504,1504,2026-11-07
-46,Seokhyeon Ko,seokhyeon-ko,https://cagenightly.com/fighters/seokhyeon-ko,1498,1505,2026-11-07
-47,Carlston Harris,carlston-harris,https://cagenightly.com/fighters/carlston-harris,1488,1543,2026-05-30
-48,Charles Radtke,charles-radtke,https://cagenightly.com/fighters/charles-radtke,1487,1506,2026-11-14
-52,Phil Rowe,phil-rowe,https://cagenightly.com/fighters/phil-rowe,1482,1523,2026-02-21
-53,Themba Gorimbo,themba-gorimbo,https://cagenightly.com/fighters/themba-gorimbo,1481,1525,2026-05-02
-55,Alex Morono,alex-morono,https://cagenightly.com/fighters/alex-morono,1480,1569,2026-02-07
-56,Ramiz Brahimaj,ramiz-brahimaj,https://cagenightly.com/fighters/ramiz-brahimaj,1480,1513,2026-08-15
-57,Chidi Njokuani,chidi-njokuani,https://cagenightly.com/fighters/chidi-njokuani,1480,1519,2026-08-15
-59,Carlos Leal,carlos-leal,https://cagenightly.com/fighters/carlos-leal,1476,1479,2026-02-21
+46,Levan Chokheli,levan-chokheli,https://cagenightly.com/fighters/levan-chokheli,1503,1503,2026-12-05
+47,Seokhyeon Ko,seokhyeon-ko,https://cagenightly.com/fighters/seokhyeon-ko,1498,1505,2026-11-07
+48,Carlston Harris,carlston-harris,https://cagenightly.com/fighters/carlston-harris,1488,1543,2026-05-30
+49,Charles Radtke,charles-radtke,https://cagenightly.com/fighters/charles-radtke,1487,1506,2026-11-14
+51,Phil Rowe,phil-rowe,https://cagenightly.com/fighters/phil-rowe,1482,1523,2026-02-21
+52,Themba Gorimbo,themba-gorimbo,https://cagenightly.com/fighters/themba-gorimbo,1481,1525,2026-05-02
+54,Alex Morono,alex-morono,https://cagenightly.com/fighters/alex-morono,1480,1569,2026-02-07
+55,Ramiz Brahimaj,ramiz-brahimaj,https://cagenightly.com/fighters/ramiz-brahimaj,1480,1513,2026-08-15
+56,Chidi Njokuani,chidi-njokuani,https://cagenightly.com/fighters/chidi-njokuani,1480,1519,2026-08-15
+58,Carlos Leal,carlos-leal,https://cagenightly.com/fighters/carlos-leal,1476,1479,2026-02-21
+61,Islam Dulatov,islam-dulatov,https://cagenightly.com/fighters/islam-dulatov,1469,1486,2026-12-05
 62,Trey Waters,trey-waters,https://cagenightly.com/fighters/trey-waters,1467,1501,2025-09-06
 63,Max Griffin,max-griffin,https://cagenightly.com/fighters/max-griffin,1459,1506,2026-04-25
 64,Andreas Gustafsson,andreas-gustafsson,https://cagenightly.com/fighters/andreas-gustafsson,1454,1481,2025-09-06
 65,Austin Vanderford,austin-vanderford,https://cagenightly.com/fighters/austin-vanderford,1450,1480,2025-10-04
-66,Niko Price,niko-price,https://cagenightly.com/fighters/niko-price,1448,1552,2026-10-10
-67,Rodrigo Sezinando,rodrigo-sezinando,https://cagenightly.com/fighters/rodrigo-sezinando,1446,1446,2026-10-31

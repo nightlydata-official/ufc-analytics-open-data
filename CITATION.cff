@@ -6,8 +6,8 @@ abstract: "Weekly UFC fighter careers, Elo ratings, judges, upsets, age curves a
 authors:
   - name: "Cage Nightly"
     website: "https://cagenightly.com"
-version: "2026.12.03"
-date-released: "2026-12-03"
+version: "2026.12.07"
+date-released: "2026-12-07"
 doi: "10.5281/zenodo.24786143"
 license: CC-BY-4.0
 url: "https://cagenightly.com/data-license"
